@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hacktoberfest2025 | Contributor Showcase</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/images/favicon.png" type="image/png" />
+
+    <!-- Meta Tags -->
+    <meta name="description" content="Meet our amazing Hacktoberfest 2025 contributors and explore their creative UI components!" />
+    <meta name="author" content="Hacktoberfest2025 Community" />
+    <meta property="og:title" content="Hacktoberfest2025 Contributor Showcase" />
+    <meta property="og:description" content="Celebrating developers and their creative UI components for Hacktoberfest 2025!" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/og-banner.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Remix Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <!-- Navbar -->
+        <nav class="navbar-glass">
+            <h2 class="logo">Contributor Showcase</h2>
+            <a href="https://github.com/withaarzoo/Hacktoberfest2025" target="_blank" rel="noopener noreferrer" class="nav-link">
+                <i class="ri-github-fill"></i> GitHub Repo
+            </a>
+        </nav>
+
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Meet Our Amazing Community</h1>
+                <p class="subtitle">
+                    A heartfelt thank-you to all the developers who have contributed their time and expertise to this project.
+                </p>
+                <a href="https://github.com/withaarzoo/Hacktoberfest2025" target="_blank" rel="noopener noreferrer" class="cta-button">
+                    View on GitHub
+                </a>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main>
+            <section class="contributors-section">
+                <h2 class="section-title">Our Contributors</h2>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <form id="search-form" class="search-bar" autocomplete="off">
+                        <i class="ri-search-line search-icon"></i>
+                        <input type="text" id="search-input" placeholder="Search by username..." aria-label="Search by username" />
+                        <button type="submit" class="search-button" aria-label="Search">
+                            <i class="ri-arrow-right-line"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Loader -->
+                <div id="loader">
+                    <div class="spinner"></div>
+                </div>
+
+                <!-- Contributors Cards -->
+                <div id="contributors-container"></div>
+
+                <!-- Load More Button -->
+                <div id="load-more-container">
+                    <button id="load-more-button" class="cta-button">Load More</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            <p>&copy; 2025 Contributor Showcase. Built with ❤️ for Hacktoberfest.</p>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
